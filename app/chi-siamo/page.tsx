@@ -109,17 +109,45 @@ export default function ChiSiamo() {
       {/* Location Section */}
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-4xl font-serif font-bold mb-6 text-gray-900">Dove Siamo</h2>
-            <p className="text-lg text-gray-600 mb-8">
-              La nostra sede si trova a Corciano, in provincia di Perugia, ma operiamo in tutta l'area circostante.
-            </p>
-            <div className="bg-white p-8 rounded-2xl shadow-lg">
-              <p className="text-xl font-bold text-gray-900 mb-2">RiccioRosso Soc. Coop. Soc.</p>
-              <p className="text-gray-600">Via Antonio Gramsci 121</p>
-              <p className="text-gray-600">06073 Corciano PG, Italia</p>
-              <p className="text-brand-red font-bold text-2xl mt-6">0758507617</p>
-              <p className="text-gray-600 mt-2">ricciorosso.corciano@gmail.com</p>
+          <div className="max-w-6xl mx-auto">
+            <div className="text-center mb-12">
+              <h2 className="text-4xl font-serif font-bold mb-6 text-gray-900">Dove Siamo</h2>
+              <p className="text-lg text-gray-600 mb-8">
+                La nostra sede si trova a Corciano, in provincia di Perugia, ma operiamo in tutta l'area circostante.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+              {/* Contact Info */}
+              <div className="bg-white p-8 rounded-2xl shadow-lg flex flex-col justify-center">
+                <p className="text-xl font-bold text-gray-900 mb-2">RiccioRosso Soc. Coop. Soc.</p>
+                <p className="text-gray-600">Via Antonio Gramsci 121</p>
+                <p className="text-gray-600 mb-6">06073 Corciano PG, Italia</p>
+                <p className="text-brand-red font-bold text-2xl mt-4">0758507617</p>
+                <p className="text-gray-600 mt-2">ricciorosso.corciano@gmail.com</p>
+                <a
+                  href="https://www.google.com/maps/dir/?api=1&destination=Via+Antonio+Gramsci+121,+06073+Corciano+PG,+Italia"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-8 inline-block bg-brand-red hover:bg-red-700 text-white px-6 py-3 rounded-full font-bold text-center transition-all shadow-lg"
+                >
+                  Ottieni Indicazioni
+                </a>
+              </div>
+
+              {/* Map */}
+              <div className="bg-white rounded-2xl shadow-lg overflow-hidden h-[400px] lg:h-auto">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2909.9445678!2d12.2876543!3d43.1347222!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132ca0e5c8f8b7b7%3A0x5f5f5f5f5f5f5f5f!2sVia%20Antonio%20Gramsci%2C%20121%2C%2006073%20Corciano%20PG%2C%20Italy!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="RiccioRosso Location Map"
+                ></iframe>
+              </div>
             </div>
           </div>
         </div>
