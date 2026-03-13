@@ -47,7 +47,7 @@ export default function Home() {
             </h1>
 
             <p className="text-xl md:text-2xl lg:text-3xl mb-10 lg:mb-12 text-gray-200 leading-relaxed font-light max-w-2xl lg:max-w-3xl xl:max-w-4xl drop-shadow-md border-l-4 border-brand-red pl-6 md:border-0 md:pl-0">
-              Il vostro partner di fiducia per servizi di assistenza qualificati a domicilio e in struttura. Professionalità, compassione e supporto personalizzato.
+              Il tuo partner di fiducia per servizi di assistenza qualificata, a domicilio e in struttura. Offriamo professionalità, empatia e supporto personalizzato per garantire benessere e serenità a ogni persona assistita.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-5 lg:gap-6">
@@ -69,7 +69,7 @@ export default function Home() {
         <div className="container mx-auto px-4 max-w-4xl text-center">
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-gray-900 mb-6">RiccioRosso: la cura che meriti</h2>
             <p className="text-lg text-gray-600 leading-relaxed mb-8">
-            Benvenuti in RiccioRosso Soc. Coop. Soc., il vostro partner di fiducia per servizi di assistenza qualificati a domicilio e in struttura a Perugia e comuni limitrofi. Ci impegniamo a offrire professionalità, compassione e supporto personalizzato per anziani, malati e disabili. Scoprite come possiamo portare serenità e benessere nella vostra vita.
+            Benvenuti in RiccioRosso Soc. Coop. Soc., il vostro partner di fiducia per servizi di assistenza qualificata a domicilio e in struttura a Perugia e nei comuni limitrofi. Ci impegniamo ogni giorno a offrire professionalità, empatia e supporto personalizzato ad anziani, persone malate e persone con disabilità. Il nostro obiettivo è garantire cura, serenità e benessere, mettendo sempre la persona al centro. Scoprite come possiamo aiutarvi a migliorare la qualità della vita vostra e dei vostri cari.
             </p>
         </div>
       </section>
